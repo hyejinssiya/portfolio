@@ -43,7 +43,7 @@ const Profile = (props) => {
           <div>
             <p className="tit">Career</p>
             <dl>
-              <dt>2022.01 ~ 엔에스원소프트</dt>
+              <dt>2023.01 ~ 엔에스원소프트</dt>
               <dd>담당업무 : 웹사이트 구축 및 유지보수</dd>
               <dd>주요프로젝트 : </dd>
             </dl>
