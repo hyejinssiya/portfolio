@@ -22,6 +22,16 @@ function Project01 ()  {
       },
       {
         "id": 2,
+        "brand": "PC, APP",
+        "name": "빌리카",
+        "link": "https://www.billycar.co.kr/",
+        "cbt": "기여도 : 퍼블리싱 50%",
+        "skill": "html, css, javascript, react",
+        "imgUrl": "/portfolio/assets/images/thum/p18.jpg",
+        "date": "2022"
+      },
+      {
+        "id": 3,
         "brand": "반응형",
         "name": "성보문화재보존관리시스템",
         "link": "https://bmuseum.or.kr/#none",
@@ -31,7 +41,7 @@ function Project01 ()  {
         "date": "2022"
     },
     {
-        "id": 3,
+        "id": 4,
         "brand": "반응형",
         "name": "강동미즈여성병원",
         "link": "http://gdmiz.com/",
@@ -41,7 +51,7 @@ function Project01 ()  {
         "date": "2022"
     },
     {
-        "id": 4,
+        "id": 5,
         "brand": "반응형",
         "name": "웹쟁이",
         "link": "https://www.webjangi.com/",
@@ -51,7 +61,7 @@ function Project01 ()  {
         "date": "2022"
     },
     {
-        "id": 5,
+        "id": 6,
         "brand": "반응형",
         "name": "더드림병원",
         "link": "http://더드림병원.kr/",
@@ -61,7 +71,7 @@ function Project01 ()  {
         "date": "2022"
     },
     {
-        "id": 6,
+        "id": 7,
         "brand": "반응형",
         "name": "SK렌터카 기업",
         "link": "https://company.skcarrental.com/",
@@ -71,7 +81,7 @@ function Project01 ()  {
         "date": "2021"
     },
     {
-        "id": 7,
+        "id": 8,
         "brand": "PC",
         "name": "LG U⁺ 차량관제",
         "link": "https://car.uplus.co.kr/security/login",
@@ -81,7 +91,7 @@ function Project01 ()  {
         "date": "2021"
     },
     {
-        "id": 8,
+        "id": 9,
         "brand": "반응형",
         "name": "Weather Q",
         "link": "https://weatherq.net/weatherq/#",
@@ -91,7 +101,7 @@ function Project01 ()  {
         "date": "2021"
     },
     {
-        "id": 9,
+        "id": 10,
         "brand": "APP",
         "name": "디에이치 포레센트",
         "link": "https://the-h.co.kr/Front/Premium/PremiumOn.aspx?no=4",
@@ -101,7 +111,7 @@ function Project01 ()  {
         "date": "2021"
     },
     {
-        "id": 10,
+        "id": 11,
         "brand": "반응형",
         "name": "노원평생교육포털",
         "link": "https://www.nowon.kr/nwll/web/main",
@@ -111,7 +121,7 @@ function Project01 ()  {
         "date": "2021"
     },
     {
-        "id": 11,
+        "id": 12,
         "brand": "반응형",
         "name": "국립중앙과학관 통합예약",
         "link": "https://rsvn.science.go.kr/nsm/main",
@@ -121,7 +131,7 @@ function Project01 ()  {
         "date": "2020"
     },
     {
-        "id": 12,
+        "id": 13,
         "brand": "반응형",
         "name": "라인뮤직아카데미",
         "link": "http://www.linemusicacademy.com/",
@@ -131,7 +141,7 @@ function Project01 ()  {
         "date": "2020"
     },
     {
-        "id": 13,
+        "id": 14,
         "brand": "APP",
         "name": "레디투스",
         "link": "http://www.reditus.co.kr/",
@@ -141,7 +151,7 @@ function Project01 ()  {
         "date": "2020"
     },
     {
-        "id": 14,
+        "id": 15,
         "brand": "APP",
         "name": "예스오더",
         "link": "https://thevc.kr/ordertech",
@@ -151,7 +161,7 @@ function Project01 ()  {
         "date": "2020"
     },
     {
-        "id": 15,
+        "id": 16,
         "brand": "APP",
         "name": "티엔씨애드컴",
         "link": "http://m.tcadcom.co.kr/",
@@ -161,7 +171,7 @@ function Project01 ()  {
         "date": "2020"
     },
     {
-        "id": 16,
+        "id": 17,
         "brand": "반응형",
         "name": "제이여성병원",
         "link": "http://www.jwhospital.co.kr/",
@@ -171,7 +181,7 @@ function Project01 ()  {
         "date": "2020"
     },
     {
-        "id": 17,
+        "id": 18,
         "brand": "반응형",
         "name": "와이드티엔에스",
         "link": "http://www.widetns.com/",

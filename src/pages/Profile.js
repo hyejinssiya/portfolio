@@ -18,11 +18,10 @@ const Profile = (props) => {
               <li>SCSS</li>
               <li>jQuery</li>
               <li>Javascript</li>
+              <li>Typescript</li>
               <li>React</li>
               <li>Vue</li>
-              <li>Vuetify</li>
               <li>Git</li>
-              <li>nexacro</li>
               <li>웹접근성(Web Accessibility)</li>
               <li>크로스브라우징</li>
             </ul>
@@ -45,7 +44,7 @@ const Profile = (props) => {
             <dl>
               <dt>2023.01 ~ 엔에스원소프트</dt>
               <dd>담당업무 : 웹사이트 구축 및 유지보수</dd>
-              <dd>주요프로젝트 : </dd>
+              <dd>주요프로젝트 : LTE-A NMS, Portal(인천공항) / DTRO 대구교통공사 / 스마트 함정 WEB, APP / 연안 빅데이터 센터 등</dd>
             </dl>
             <dl>
               <dt>2022.07 ~ 2022.12 서밋코퍼레이션</dt>
