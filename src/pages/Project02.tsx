@@ -17,7 +17,7 @@ const PERSONAL_PROJECTS: PersonalProject[] = [
   {
     title: '시니어 소모임 앱 "모임통" (가상)',
     tech: 'React Native (Expo) · TypeScript · Supabase',
-    link: 'https://moimtong.vercel.app',
+    link: 'https://moimtong-two.vercel.app',
   },
 ];
 
