@@ -10,17 +10,12 @@ interface PersonalProject {
 
 const PERSONAL_PROJECTS: PersonalProject[] = [
   {
-    title: 'SUBWAY',
-    tech: 'Vue.js',
-    link: 'https://guileless-kitsune-c64a4d.netlify.app/',
-  },
-  {
-    title: '부동산커뮤니티앱(가상)',
+    title: '부동산 커뮤니티 앱 "온집" (가상)',
     tech: 'Next.js · TypeScript · Zustand',
-    link: 'https://jib-nuri.vercel.app',
+    link: 'https://onzip-five.vercel.app',
   },
   {
-    title: '시니어 소모임 앱(가상)',
+    title: '시니어 소모임 앱 "모임통" (가상)',
     tech: 'React Native (Expo) · TypeScript · Supabase',
     link: 'https://moimtong.vercel.app',
   },
@@ -48,24 +43,23 @@ const Project02: React.FC = () => {
               rel="noreferrer"
               sx={{
                 display: 'block',
-                width: { xs: '100%', md: '100%', lg: '90%' },
+                width: { xs: '100%', md: '100%', lg: '70%' },
                 fontSize: { xs: '1.6rem', sm: '2.4rem', md: '3.25rem', lg: '4rem' },
                 fontWeight: 700,
                 borderBottom: '1px solid rgba(255, 255, 255, 0.5)',
                 pb: 0,
-                lineHeight: 1.3,
+                lineHeight: 1.4,
               }}
             >
               {project.title}{' '}
               <Box
                 component="span"
                 sx={{
-                  display: { xs: 'block', sm: 'inline-block' },
+                  display: 'block',
                   fontSize: { xs: '0.95rem', sm: '1.25rem', md: '1.5rem', lg: '1.75rem' },
                   fontWeight: 500,
                   color: 'text.secondary',
-                  ml: { xs: 0, sm: '12px' },
-                  mt: { xs: 0.5, sm: 0 },
+                  lineHeight: 2
                 }}
               >
                 {project.tech}
